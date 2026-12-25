@@ -33,6 +33,8 @@ no GPU needed.
 
 ## Demo
 
+**[Watch the demo video](docs/checkit-demo-final.mp4)**
+
 The dashboard starts with a realistic mix — healthy, covered, blurry and
 too-dark cameras. Click **Cover** on any card and Checkit turns it red and
 records an alert within seconds; click **Healthy** and the recovery is
